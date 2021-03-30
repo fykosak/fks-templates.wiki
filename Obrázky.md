@@ -1,5 +1,3 @@
-# Obrázky
-
 Občas je pro přehlednost řešení dobré přidat k úloze obrázek. Ve FYKOSu
 na to používáme hlavně Metapost, Gnuplot nebo případně IPE, které se
 samy přeloží na požadovaný obrázek, na web se obrázky vkládají ve
