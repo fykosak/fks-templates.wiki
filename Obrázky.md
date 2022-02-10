@@ -146,6 +146,26 @@ pomocí `\newpage` (případně dvojicí `\illtoptrue` a `\illtopfalse`, viz
 `fksfigures.sty`). Obrázek bez popisku má jako popisek `{}`, pokud chci
 jenom číslovaný popisek, použije se `{ }`.
 
+Dva obrázky vedle sebe je možné přidat pomocí prostředí `minipage`.
+
+``` latex
+\begin{figure}[h!] % to cele bude na stred a TADY
+  \centering
+  \begin{minipage}{0.4\textwidth}% prvni obrazek -- equivalent "figure" -- muze mit i caption a label
+    \includegraphics[width=\linewidth]{picture1_name}
+    \caption{The left caption.}
+  \end{minipage}%
+  \qquad % sem libovolne horizontalni prazdne misto
+  \begin{minipage}{0.4\textwidth}% druhy obrazek -- equivalent "figure" -- muze mit i caption a label
+    \includegraphics[width=\linewidth]{picture2_name}
+    \caption{The right caption.}
+  \end{minipage}%
+  \caption{the common caption}% to cele dohromady je figure, tak to muze mit i caption
+  \label{fig:1figs}% i label .. samozrejme zakomentuj to, co nechces
+\end{figure}
+
+```
+
 ### Pravidla a ověřené postupy
 
 #### Základní
